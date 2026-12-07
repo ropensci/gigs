@@ -10,11 +10,9 @@ state and is being actively
 developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![R-CMD-check](https://github.com/ropensci/gigs/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ropensci/gigs/actions/workflows/R-CMD-check.yaml)
 [![pkgcheck](https://github.com/ropensci/gigs/workflows/pkgcheck/badge.svg)](https://github.com/ropensci/gigs/actions?query=workflow%3Apkgcheck)
-[![codecov](https://codecov.io/github/ropensci/gigs/graph/badge.svg?token=FZcgqIpQL4)](https://codecov.io/github/ropensci/gigs)
-[![CRAN
-version](https://www.r-pkg.org/badges/version/gigs)](https://www.r-pkg.org/pkg/gigs)
+[![codecov](https://codecov.io/github/ropensci/gigs/graph/badge.svg?token=FZcgqIpQL4)](https://app.codecov.io/github/ropensci/gigs)
 [![ropensci](https://badges.ropensci.org/626_status.svg)](https://github.com/ropensci/software-review/issues/626)
-[![status](https://joss.theoj.org/papers/c9986578f8e3d93f6195f03e8d23308b/status.svg)](https://joss.theoj.org/papers/c9986578f8e3d93f6195f03e8d23308b)
+[![status](https://joss.theoj.org/papers/10.21105/joss.07655/status.svg)](https://joss.theoj.org/papers/10.21105/joss.07655)
 <!-- badges: end -->
 
 ## Overview
@@ -42,7 +40,7 @@ used in downstream analyses.
 ## Installation
 
 You can install the development version of **gigs** from
-[GitHub](https://www.github.com/ropensci/gigs) with `pak`, or from the
+[GitHub](https://github.com/ropensci/gigs/) with `pak`, or from the
 [ropensci R-universe](https://ropensci.r-universe.dev/builds):
 
 ``` r
@@ -468,15 +466,15 @@ are implemented but not others.
 
 | Software | Platform | WHO (0-5 years) | IG-21<sup>st</sup> NBS | IG-21<sup>st</sup> PNG | IG-21<sup>st</sup> Fetal | Functionality |
 |----|----|----|----|----|----|----|
-| [gigs](https://www.github.com/ropensci/gigs/) | R | ✅ | ✅ | ✅ | ✅ | Values ↔ z-scores/centiles |
-| [anthro](https://cran.r-project.org/web/packages/anthro/index.html) | R | ✅ | ❌ | ❌ | ❌ | Values → z-scores |
-| [AGD](https://cran.r-project.org/web/packages/AGD/index.html) | R | ✅ | ❌ | ❌ | ❌ | Values ↔ z-scores |
-| [childsds](https://cran.r-project.org/web/packages/childsds/index.html) | R | ✅ | ❌ | ❌ | ❌ | Values → z-scores/centiles |
-| [ki-tools/growthstandards](https://www.github.com/ki-tools/growthstandards/) | R | ✅ | ✅ | ⚠️ | ⚠️ | Values ↔ z-scores/centiles |
+| [gigs](https://github.com/ropensci/gigs/) | R | ✅ | ✅ | ✅ | ✅ | Values ↔ z-scores/centiles |
+| [anthro](https://CRAN.R-project.org/package=anthro) | R | ✅ | ❌ | ❌ | ❌ | Values → z-scores |
+| [AGD](https://CRAN.R-project.org/package=AGD) | R | ✅ | ❌ | ❌ | ❌ | Values ↔ z-scores |
+| [childsds](https://CRAN.R-project.org/package=childsds) | R | ✅ | ❌ | ❌ | ❌ | Values → z-scores/centiles |
+| [ki-tools/growthstandards](https://github.com/ki-tools/growthstandards/) | R | ✅ | ✅ | ⚠️ | ⚠️ | Values ↔ z-scores/centiles |
 | [nutriverse/intergrowth](https://github.com/nutriverse/intergrowth/) | R | ❌ | ❌ | ❌ | ⚠️ | Values → z-scores/centiles |
-| [sitar](https://cran.r-project.org/web/packages/sitar/index.html) | R | ✅ | ❌ | ❌ | ❌ | Values ↔ z-scores/centiles |
-| [zscorer](https://cran.r-project.org/web/packages/zscorer/index.html) | R | ✅ | ❌ | ❌ | ❌ | Values → z-scores/centiles |
-| [gigs](https://www.github.com/ropensci/gigs-stata/) (Stata) | Stata | ✅ | ✅ | ✅ | ✅ | Values ↔ z-scores/centiles |
+| [sitar](https://CRAN.R-project.org/package=sitar) | R | ✅ | ❌ | ❌ | ❌ | Values ↔ z-scores/centiles |
+| [zscorer](https://CRAN.R-project.org/package=zscorer) | R | ✅ | ❌ | ❌ | ❌ | Values → z-scores/centiles |
+| [gigs](https://github.com/lshtm-gigs/gigs-stata/) (Stata) | Stata | ✅ | ✅ | ✅ | ✅ | Values ↔ z-scores/centiles |
 | [zanthro](https://journals.sagepub.com/doi/epdf/10.1177/1536867X1301300211) (Stata) | Stata | ✅ | ❌ | ❌ | ❌ | Values → z-scores/centiles |
 | [gigs](https://github.com/SASPAC/gigs/) (SAS) | SAS | ✅ | ✅ | ✅ | ✅ | Values ↔ z-scores/centiles |
 
@@ -490,15 +488,15 @@ online in the **gigs** benchmarking
 
 | Software | Platform | WHO (0-5 years) (ms) | IG-21<sup>st</sup> NBS (ms) | IG-21<sup>st</sup> PNG (ms) | IG-21<sup>st</sup> Fetal (ms) |
 |----|----|----|----|----|----|
-| [gigs](https://www.github.com/ropensci/gigs/) | R | 101 | 79 | 21 | 11 |
-| [anthro](https://cran.r-project.org/web/packages/anthro/index.html) | R | 2178 | ❌ | ❌ | ❌ |
-| [AGD](https://cran.r-project.org/web/packages/AGD/index.html) | R | 113 | ❌ | ❌ | ❌ |
-| [childsds](https://cran.r-project.org/web/packages/childsds/index.html) | R | 125 | ❌ | ❌ | ❌ |
-| [ki-tools/growthstandards](https://www.github.com/ki-tools/growthstandards/) | R | 89 | 70 | 41 | 12 |
+| [gigs](https://github.com/ropensci/gigs/) | R | 101 | 79 | 21 | 11 |
+| [anthro](https://CRAN.R-project.org/package=anthro) | R | 2178 | ❌ | ❌ | ❌ |
+| [AGD](https://CRAN.R-project.org/package=AGD) | R | 113 | ❌ | ❌ | ❌ |
+| [childsds](https://CRAN.R-project.org/package=childsds) | R | 125 | ❌ | ❌ | ❌ |
+| [ki-tools/growthstandards](https://github.com/ki-tools/growthstandards/) | R | 89 | 70 | 41 | 12 |
 | [nutriverse/intergrowth](https://github.com/nutriverse/intergrowth/) | R | ❌ | ❌ | ❌ | 17 |
-| [sitar](https://cran.r-project.org/web/packages/sitar/index.html) | R | 46 | ❌ | ❌ | ❌ |
-| [zscorer](https://cran.r-project.org/web/packages/zscorer/index.html) | R | NA | ❌ | ❌ | ❌ |
-| [gigs](https://www.github.com/ropensci/gigs-stata/) (Stata) | Stata | 351 | 382 | 108 | 58 |
+| [sitar](https://CRAN.R-project.org/package=sitar) | R | 46 | ❌ | ❌ | ❌ |
+| [zscorer](https://CRAN.R-project.org/package=zscorer) | R | NA | ❌ | ❌ | ❌ |
+| [gigs](https://github.com/lshtm-gigs/gigs-stata/) (Stata) | Stata | 351 | 382 | 108 | 58 |
 | [zanthro](https://journals.sagepub.com/doi/epdf/10.1177/1536867X1301300211) (Stata) | Stata | 1063 | ❌ | ❌ | ❌ |
 | [gigs](https://github.com/SASPAC/gigs/) (SAS) | SAS | 186 | 187 | 89 | 90 |
 

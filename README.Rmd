@@ -31,10 +31,9 @@ library(gigs)
 [![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![R-CMD-check](https://github.com/ropensci/gigs/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ropensci/gigs/actions/workflows/R-CMD-check.yaml)
 [![pkgcheck](https://github.com/ropensci/gigs/workflows/pkgcheck/badge.svg)](https://github.com/ropensci/gigs/actions?query=workflow%3Apkgcheck)
-[![codecov](https://codecov.io/github/ropensci/gigs/graph/badge.svg?token=FZcgqIpQL4)](https://codecov.io/github/ropensci/gigs)
-[![CRAN version](https://www.r-pkg.org/badges/version/gigs)](https://www.r-pkg.org/pkg/gigs)
+[![codecov](https://codecov.io/github/ropensci/gigs/graph/badge.svg?token=FZcgqIpQL4)](https://app.codecov.io/github/ropensci/gigs)
 [![ropensci](https://badges.ropensci.org/626_status.svg)](https://github.com/ropensci/software-review/issues/626)
-[![status](https://joss.theoj.org/papers/c9986578f8e3d93f6195f03e8d23308b/status.svg)](https://joss.theoj.org/papers/c9986578f8e3d93f6195f03e8d23308b)
+[![status](https://joss.theoj.org/papers/10.21105/joss.07655/status.svg)](https://joss.theoj.org/papers/10.21105/joss.07655)
 <!-- badges: end -->
 
 ## Overview
@@ -60,7 +59,7 @@ analyses.
 ## Installation
 
 You can install the development version of **gigs** from
-[GitHub](https://www.github.com/ropensci/gigs) with `pak`, or from the
+[GitHub](https://github.com/ropensci/gigs/) with `pak`, or from the
 [ropensci R-universe](https://ropensci.r-universe.dev/builds):
 
 ``` r
@@ -389,14 +388,14 @@ half <- if (knitr::is_html_output()) {
   knitr::asis_output(x = "⚠")
 }
 
-anthro <- knitr::asis_output(x = "[anthro](https://cran.r-project.org/web/packages/anthro/index.html)")
-AGD <- knitr::asis_output(x = "[AGD](https://cran.r-project.org/web/packages/AGD/index.html)")
-childsds <- knitr::asis_output(x = "[childsds](https://cran.r-project.org/web/packages/childsds/index.html)")
-gigs_r <- knitr::asis_output(x = "[gigs](https://www.github.com/ropensci/gigs/)")
-growthstans <- knitr::asis_output(x = "[ki-tools/growthstandards](https://www.github.com/ki-tools/growthstandards/)")
-sitar <- knitr::asis_output(x = "[sitar](https://cran.r-project.org/web/packages/sitar/index.html)")
-zscorer <- knitr::asis_output(x = "[zscorer](https://cran.r-project.org/web/packages/zscorer/index.html)")
-gigs_stata <- knitr::asis_output(x = "[gigs](https://www.github.com/ropensci/gigs-stata/) (Stata)")
+anthro <- knitr::asis_output(x = "[anthro](https://CRAN.R-project.org/package=anthro)")
+AGD <- knitr::asis_output(x = "[AGD](https://CRAN.R-project.org/package=AGD)")
+childsds <- knitr::asis_output(x = "[childsds](https://CRAN.R-project.org/package=childsds)")
+gigs_r <- knitr::asis_output(x = "[gigs](https://github.com/ropensci/gigs/)")
+growthstans <- knitr::asis_output(x = "[ki-tools/growthstandards](https://github.com/ki-tools/growthstandards/)")
+sitar <- knitr::asis_output(x = "[sitar](https://CRAN.R-project.org/package=sitar)")
+zscorer <- knitr::asis_output(x = "[zscorer](https://CRAN.R-project.org/package=zscorer)")
+gigs_stata <- knitr::asis_output(x = "[gigs](https://github.com/lshtm-gigs/gigs-stata/) (Stata)")
 zanthro <- knitr::asis_output(x = "[zanthro](https://journals.sagepub.com/doi/epdf/10.1177/1536867X1301300211) (Stata)")
 intergrowth <- knitr::asis_output(x = "[nutriverse/intergrowth](https://github.com/nutriverse/intergrowth/)")
 gigs_sas <- knitr::asis_output(x = "[gigs](https://github.com/SASPAC/gigs/) (SAS)")
@@ -533,7 +532,7 @@ Follow-up Study of the INTERGROWTH-21st Project.** *Lancet Glob Health*
 
 * INTERGROWTH-21<sup>st</sup> Fetal standards
   * Papageorghiou AT, Ohuma EO, Altman DG, Todros T, Cheikh Ismail L,
-Lambert A et al. **International standards for fetal growth based on
+Lambert A et al. **International standards for fetal growth based on
 serial ultrasound measurements: the Fetal Growth Longitudinal Study of
 the INTERGROWTH-21st Project.** *Lancet* 2014, **384(9946):869-79.**
 doi:
@@ -554,7 +553,7 @@ INTERGROWTH-21st Project: prospective cohort study in eight countries.**
 *BMJ* 2016, **355:i5662** doi:
 [10.1136/bmj.i5662](https://dx.doi.org/10.1136/bmj.i5662)
   * Papageorghiou AT, Kennedy SH, Salomon LJ, Ohuma EO, Cheikh Ismail L,
-Barros FC et al. **International standards for early fetal size and
+Barros FC et al. **International standards for early fetal size and
 pregnancy dating based on ultrasound measurement of crown-rump length in
 the first trimester of pregnancy.** *Ultrasound Obstet Gynecol* 2014,
 **44(6):641-48** doi:
@@ -571,7 +570,7 @@ INTERGROWTH-21st Project.** *Am J Obstet Gynecol* 2021,
 **222(6):602.e1-602.e15** doi:
 [10.1016/j.ajog.2020.01.012](https://dx.doi.org/10.1016/j.ajog.2020.01.012)
   * Rodriguez-Sibaja MJ, Villar J, Ohuma EO, Napolitano R, Heyl S, Carvalho
-M et al. **Fetal cerebellar growth and Sylvian fissure maturation:
+M et al. **Fetal cerebellar growth and Sylvian fissure maturation:
 international standards from Fetal Growth Longitudinal Study of
 INTERGROWTH-21st Project** *Ultrasound Obstet Gynecol* 2021,
 **57(4):614-623** doi:
