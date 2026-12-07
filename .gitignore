@@ -10,3 +10,4 @@ data-raw/tables/*/stata/
 /Meta/
 inst/doc
 /tests/outputs/
+.RData
