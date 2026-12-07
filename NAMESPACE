@@ -34,10 +34,14 @@ export(report_units)
 export(value2centile)
 export(value2zscore)
 export(zscore2value)
-importFrom(rlang,enquo)
-importFrom(rlang,eval_tidy)
-importFrom(stats,complete.cases)
-importFrom(stats,pnorm)
-importFrom(stats,qnorm)
-importFrom(stats,setNames)
+importFrom(rlang,
+  enquo,
+  eval_tidy
+)
+importFrom(stats,
+  complete.cases,
+  pnorm,
+  qnorm,
+  setNames
+)
 importFrom(utils,getFromNamespace)
