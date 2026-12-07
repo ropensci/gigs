@@ -175,7 +175,7 @@ waz_png <- with(life6mo, value2zscore(y =  wt_kg,
                                       acronym = "wfa"))
 ```
 
-This "out of bounds" warning from *gigs** tells us that it couldn't calculate a 
+This "out of bounds" warning from **gigs** tells us that it couldn't calculate a 
 z-score for 128 observations, because the post-menstrual age for those
 observations was outside the range of the `r intergrowth21st` Postnatal Growth
 Standards (i.e. 27 to 64 weeks' post-menstrual age).
