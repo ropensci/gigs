@@ -35,6 +35,103 @@ test_that("gigs_zscoring_lgls() produces expected values", {
   )
 })
 
+#' @srrstats {G5.2, G5.2a, G5.2b} Test out warnings for this *internal*
+#'   function - these will be printed to the console when users supply specific
+#'   data.
+test_that("gigs z-scoring functions produce expected values", {
+
+  # Obs 1 and 4 use INTERGROWTH-21st NB standards
+  # Obs 2 and 5 use the INTERGROWTH-21st PNG standards
+  # Obs 3 and 6 use the WHO GS
+  gest_days <- c(rep(35 * 7, 3), rep(35 * 7, 3))
+  age_days <- c(0, 100, 500, 2, 100, 500)
+  pma_wks <- (gest_days + age_days) / 7
+  sex <- rep.int(c("M", "F"), c(3, 3))
+  wt_kg <- c(3, 6, 9, 3, 6, 9)
+  len_cm <- rep.int(c(52.2, 60.4, 75), 2)
+  head_cm <- rep.int(c(30, 40, 49), 2)
+  ids <- factor(rep.int(c("A", "B"), c(3, 3)))
+
+  calc_ig_nbs <- function(acronym, sex, x, y) {
+    value2zscore("ig_nbs", acronym = acronym, sex = sex[c(1, 4)],
+                 x = x[c(1, 4)], y = y[c(1, 4)])
+  }
+
+  calc_ig_png <- function(acronym, sex, x, y) {
+    value2zscore("ig_png", acronym = acronym, sex = sex[c(2, 5)],
+                 x = x[c(2, 5)], y = y[c(2, 5)])
+  }
+
+  calc_who_gs <- function(acronym, sex, x, y) {
+    value2zscore("who_gs", acronym = acronym, sex = sex[c(3, 6)],
+                 x = x[c(3, 6)], y = y[c(3, 6)])
+  }
+
+  # Compare for weight-for-age z-score (WAZ)
+  waz <- gigs_waz(weight_kg = wt_kg,
+                  age_days = age_days,
+                  gest_days = gest_days,
+                  sex = sex,
+                  id = ids)
+
+  waz_ig_nbs <- calc_ig_nbs("wfga", sex, gest_days, wt_kg)
+  expect_equal(waz[c(1, 4)], waz_ig_nbs)
+
+  waz_ig_png <- calc_ig_png("wfa", sex, pma_wks, wt_kg)
+  expect_equal(waz[c(2, 5)], waz_ig_png)
+
+  waz_who_gs <- calc_who_gs("wfa", sex, age_days, wt_kg)
+  expect_equal(waz[c(3, 6)], waz_who_gs)
+
+  # Compare for length/height-for-age z-score (LHAZ)
+  lhaz <- gigs_lhaz(lenht_cm = len_cm,
+                    age_days = age_days,
+                    gest_days = gest_days,
+                    sex = sex,
+                    id = ids)
+
+  lhaz_ig_nbs <- calc_ig_nbs("lfga", sex, gest_days, len_cm)
+  expect_equal(lhaz[c(1, 4)], lhaz_ig_nbs)
+
+  lhaz_ig_png <- calc_ig_png("lfa", sex, pma_wks, len_cm)
+  expect_equal(lhaz[c(2, 5)], lhaz_ig_png)
+
+  lhaz_who_gs <- calc_who_gs("lhfa", sex, age_days, len_cm)
+  expect_equal(lhaz[c(3, 6)], lhaz_who_gs)
+
+  # Weight-for-length/height z-score (WLZ)
+  #   Note: There's no at-birth standards for weight-for-length, so elements 1
+  #   and 4 have `NA` values
+  wlz <- gigs_wlz(weight_kg = wt_kg,
+                  lenht_cm = len_cm,
+                  age_days = age_days,
+                  gest_days = gest_days,
+                  sex = sex,
+                  id = ids)
+  expect_equal(wlz[c(1, 4)], c(NA_real_, NA_real_))
+
+  wlz_ig_png <- calc_ig_png("wfl", sex, len_cm, wt_kg)
+  expect_equal(wlz[c(2, 5)], wlz_ig_png)
+
+  wlz_who_gs <- calc_who_gs("wfl", sex, len_cm, wt_kg)
+  expect_equal(wlz[c(3, 6)], wlz_who_gs)
+
+  # Head circumference-for-age z-score (HCAZ)
+  hcaz <- gigs_hcaz(headcirc_cm = head_cm,
+                    age_days = age_days,
+                    gest_days = gest_days,
+                    sex = sex,
+                    id = ids)
+
+  hcaz_ig_nbs <- calc_ig_nbs("hcfga", sex, gest_days, head_cm)
+  expect_equal(hcaz[c(1, 4)], hcaz_ig_nbs)
+
+  hcaz_ig_png <- calc_ig_png("hcfa", sex, pma_wks, head_cm)
+  expect_equal(hcaz[c(2, 5)], hcaz_ig_png)
+
+  hcaz_who_gs <- calc_who_gs("hcfa", sex, age_days, head_cm)
+  expect_equal(hcaz[c(3, 6)], hcaz_who_gs)
+})
 
 #' @srrstats {G5.2, G5.2a, G5.2b} Test out error behaviour for
 #'   gigs_zscoring_lgls() - to ensure it functions correctly, even if the user
