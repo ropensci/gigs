@@ -16,6 +16,10 @@
 #'
 #'   * WHO Growth Standards (family = `"who_gs"`)
 #'     - Between 0 and 1856 days for `"wfa"`, `"bfa"`, `"lhfa"`, and `"hcfa"`.
+#'       For `"lhfa"`, `x` values in the intervals `[730, 730.5)` and
+#'       `[730.5, 731)` are set to `730` and `731`, respectively, to reflect the
+#'       split between the length-for-age (0 to 730 days) and height-for-age
+#'       (731 days and over) standards.
 #'     - Between 45 and 110 cm for `"wfl"`.
 #'     - Between 65 and 120 cm for `"wfh"`.
 #'     - Between 91 and 1856 days for `"acfa"`, `"ssfa"`, `"tsfa"`.

@@ -108,3 +108,16 @@ test_that(
     }
   }
 )
+
+# Additional tests for fractional ages near 24mo when using "lhfa" standard ----
+
+test_that(
+  desc = "Length/height-for-age: Handle 730/731-day boundary properly ",
+  {
+    expect_equal(
+      object = split_age_at_two_years(
+        c(730, 730.49, 730.4999, 730.5, 730.50001, 730.51, 731)
+      ),
+      expected = c(730, 730, 730, 731, 731, 731, 731)
+    )
+})

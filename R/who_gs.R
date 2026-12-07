@@ -5,6 +5,7 @@
 #' @note This function will fail if given inputs of different lengths.
 #' @noRd
 who_gs_z2v_internal <- function(z, x, sex, acronym) {
+  if (acronym == "lhfa") x <- split_age_at_two_years(x)
   lms <- who_gs_lms(x = x, sex = sex, acronym = acronym)
   with(lms, who_gs_lms_z2v(z = z, l = L, m = M, s = S, acronym = acronym))
 }
@@ -14,11 +15,12 @@ who_gs_z2v_internal <- function(z, x, sex, acronym) {
 #' @note This function will fail if given inputs of different lengths.
 #' @noRd
 who_gs_v2z_internal <- function(y, x, sex, acronym) {
+  if (acronym == "lhfa") x <- split_age_at_two_years(x)
   lms <- who_gs_lms(x = x, sex = sex, acronym = acronym)
   with(lms, who_gs_lms_v2z(y, l = L, m = M, s = S, acronym = acronym))
 }
 
-# INTERNAL: Retriving LMS values -----------------------------------------------
+# INTERNAL: Retrieving LMS values ----------------------------------------------
 
 #' Retrieve LMS values for WHO Child Growth Standards
 #'
@@ -199,6 +201,22 @@ who_gs_lms_z2v_under_minus_three <- function(z, l, m, s) {
 #' @noRd
 who_gs_lms2value <- function(l, m, s, n_sd) {
   m * (1 + l * s * n_sd)^(1 / l)
+}
+
+# INTERNAL: Split 'age' for length/height-for-age z-scores at 730 days ---------
+
+#' Split age (as `x` variable) for length/height-for-age in WHO standards
+#' @param x A numeric vector of length one or more with age values for the WHO
+#'   length/height-for-age standard (`"lhfa"`).
+#' @returns Numeric vector the same length at `x` where elements in the interval
+#'   `[730, 730.5)` are set to `730` (the end of the WHO coverage for
+#'   length-for-age), and elements in the interval `[730.5, 731)` are set to
+#'   `731`.
+#' @noRd
+split_age_at_two_years <- function(x) {
+  x[x >= 730 & x < 730.5] <- 730
+  x[x >= 730.5 & x < 731] <- 731
+  x
 }
 
 # SRR tags ---------------------------------------------------------------------

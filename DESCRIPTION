@@ -14,8 +14,10 @@ Authors@R: c(
            comment = c(ORCID = "0000-0002-8159-0414")),
     person("Victor", "Ordu", role = "rev",
            comment = c(ORCID = "0000-0003-3716-0668")),
-    person("Bill & Melinda Gates Foundation", role = "fnd"),
-    person("London School of Hygiene & Tropical Medicine", role = "cph")
+    person("Gates Foundation", role = "fnd",
+           comment = c(ROR = "0456r8d26")),
+    person("London School of Hygiene & Tropical Medicine", role = "cph",
+           comment = c(ROR = "00a0jsq62"))
   )
 Description: Convert between anthropometric measures and z-scores/centiles
     in multiple growth standards, and classify fetal, newborn, and child
@@ -24,7 +26,7 @@ Description: Convert between anthropometric measures and z-scores/centiles
     Growth Consortium for the 21st Century, gigs makes growth assessment
     easy and reproducible for clinicians, researchers and policy-makers.
 License: GPL (>= 3)
-URL: https://github.com/ropensci/gigs/, https://docs.ropensci.org/gigs
+URL: https://github.com/ropensci/gigs/, https://docs.ropensci.org/gigs/
 BugReports: https://github.com/ropensci/gigs/issues
 Depends: 
     R (>= 4.1.0)
@@ -47,7 +49,8 @@ Suggests:
     cowplot,
     viridis,
     mfp,
-    tidyr (>= 1.0.0)
+    tidyr (>= 1.0.0),
+    autotest
 VignetteBuilder: 
     knitr
 Config/testthat/edition: 3
@@ -58,4 +61,4 @@ Language: en-GB
 LazyData: true
 Roxygen: list(markdown = TRUE,
               roclets = c("namespace", "rd", "srr::srr_stats_roclet"))
-RoxygenNote: 7.3.2
+Config/roxygen2/version: 8.1.2
