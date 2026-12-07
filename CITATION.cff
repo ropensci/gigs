@@ -395,7 +395,7 @@ references:
 - type: software
   title: 'autotest: Automatic Package Testing'
   notes: Suggests
-  url: https://docs.ropensci.org/autotest/
+  url: https://mpadge.github.io/autotest/
   repository: https://CRAN.R-project.org/package=autotest
   authors:
   - family-names: Padgham
