@@ -29,8 +29,9 @@
 #'     - Postnatal: Uncorrected WHO Child Growth standards
 #'
 #'   For `gigs_wlz()`, two WHO standards are available:
-#'   * The weight-for-length standard, which is applied when `age_days < 731`.
-#'   * The weight-for-height standard, which is applied when `age_days >= 731`.
+#'   * The weight-for-length standard, which is applied when `age_days < 730.5`.
+#'   * The weight-for-height standard, which is applied when
+#'     `age_days >= 730.5`.
 #' @param weight_kg A numeric vector of length one or more with weight in kg.
 #' @param age_days A numeric vector of length one or more with ages in days.
 #' @param gest_days A numeric vector of length one or more with gestational ages
@@ -165,7 +166,7 @@ gigs_waz_internal <- function(weight_kg,
   if (is.null(gigs_lgls)) {
     gigs_lgls <- gigs_zscoring_lgls(gest_days = gest_days,
                                     age_days = age_days,
-                                    id = id, 
+                                    id = id,
                                     call = rlang::caller_call())
   }
   gigs_lgls <- lapply(X = gigs_lgls, FUN = \(lgl) lgl & !is.na(weight_kg))
@@ -242,8 +243,8 @@ gigs_wlz_internal <- function(weight_kg,
 
 
   use_ig_png <- gigs_lgls[["ig_png"]] & inrange(lenht_cm, c(35, 65))
-  use_who_wfl <- gigs_lgls[["who_gs"]] & age_days  < 731
-  use_who_wfh <- gigs_lgls[["who_gs"]] & age_days >= 731
+  use_who_wfl <- gigs_lgls[["who_gs"]] & age_days  < 730.5
+  use_who_wfh <- gigs_lgls[["who_gs"]] & age_days >= 730.5
 
   z_ig_png <- fn_on_subset(ig_png_v2z_internal,
                            use_ig_png,
@@ -331,7 +332,7 @@ gigs_hcaz_internal <- function(headcirc_cm,
 #'   individual is used as a birth measure. If `NULL` (the default), the
 #'   function will assume the input data comes from the one individual.
 #' @param call A calling environment (default = `rlang::caller_env()`) used to
-#'   improve formatting of warnings/errors.  
+#'   improve formatting of warnings/errors.
 #' @note The logical vectors returned by this function will have `FALSE`
 #'   elements where either `gest_days` or `age_days` is `NA`.
 #' @returns Named list with three logical vectors `ig_nbs`, `ig_png`, and
@@ -339,9 +340,9 @@ gigs_hcaz_internal <- function(headcirc_cm,
 #'   from that named list should be used.
 #' @rdname gigs_xaz
 #' @noRd
-gigs_zscoring_lgls <- function(age_days, 
-                               gest_days, 
-                               id = NULL, 
+gigs_zscoring_lgls <- function(age_days,
+                               gest_days,
+                               id = NULL,
                                call = rlang::caller_env()) {
   len_age_days <- length(age_days)
   len_gest_days <- length(gest_days)
