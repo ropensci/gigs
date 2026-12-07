@@ -26,6 +26,10 @@ follows:
 \item WHO Growth Standards (family = \code{"who_gs"})
 \itemize{
 \item Between 0 and 1856 days for \code{"wfa"}, \code{"bfa"}, \code{"lhfa"}, and \code{"hcfa"}.
+For \code{"lhfa"}, \code{x} values in the intervals \verb{[730, 730.5)} and
+\verb{[730.5, 731)} are set to \code{730} and \code{731}, respectively, to reflect the
+split between the length-for-age (0 to 730 days) and height-for-age
+(731 days and over) standards.
 \item Between 45 and 110 cm for \code{"wfl"}.
 \item Between 65 and 120 cm for \code{"wfh"}.
 \item Between 91 and 1856 days for \code{"acfa"}, \code{"ssfa"}, \code{"tsfa"}.
@@ -98,7 +102,7 @@ growth standards
 }
 \note{
 Inputs other than \code{acronym} and \code{family} will be recycled by
-\code{\link[vctrs:vec_recycle]{vctrs::vec_recycle_common()}}, and must adhere to the
+\code{\link[vctrs:vec_recycle_common]{vctrs::vec_recycle_common()}}, and must adhere to the
 \link[vctrs:theory-faq-recycling]{vctrs recycling rules}.
 }
 \examples{

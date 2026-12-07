@@ -88,13 +88,14 @@ weeks' PMA
 
 For \code{gigs_wlz()}, two WHO standards are available:
 \itemize{
-\item The weight-for-length standard, which is applied when \code{age_days < 731}.
-\item The weight-for-height standard, which is applied when \code{age_days >= 731}.
+\item The weight-for-length standard, which is applied when \code{age_days < 730.5}.
+\item The weight-for-height standard, which is applied when
+\code{age_days >= 730.5}.
 }
 }
 \note{
 These functions expect vectors which are recyclable with
-\code{\link[vctrs:vec_recycle]{vctrs::vec_recycle_common()}}.
+\code{\link[vctrs:vec_recycle_common]{vctrs::vec_recycle_common()}}.
 }
 \examples{
 gest_days <- c(rep(35 * 7, 3), rep(35 * 7, 3))

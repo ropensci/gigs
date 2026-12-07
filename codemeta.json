@@ -4,7 +4,7 @@
   "identifier": "gigs",
   "description": "Convert between anthropometric measures and z-scores/centiles in multiple growth standards, and classify fetal, newborn, and child growth accordingly. With a simple interface to growth standards from the World Health Organisation and International Fetal and Newborn Growth Consortium for the 21st Century, gigs makes growth assessment easy and reproducible for clinicians, researchers and policy-makers.",
   "name": "gigs: Assess Fetal, Newborn, and Child Growth with International Standards",
-  "relatedLink": "https://docs.ropensci.org/gigs",
+  "relatedLink": "https://docs.ropensci.org/gigs/",
   "codeRepository": "https://github.com/ropensci/gigs/",
   "issueTracker": "https://github.com/ropensci/gigs/issues",
   "license": "https://spdx.org/licenses/GPL-3.0",
@@ -14,7 +14,7 @@
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.5.1 (2025-06-13 ucrt)",
+  "runtimePlatform": "R version 4.6.2 (2026-10-29 ucrt)",
   "author": [
     {
       "@type": "Person",
@@ -59,7 +59,7 @@
   "funder": [
     {
       "@type": "Organization",
-      "name": "Bill & Melinda Gates Foundation"
+      "name": "Gates Foundation"
     }
   ],
   "maintainer": [
@@ -217,6 +217,18 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=tidyr"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "autotest",
+      "name": "autotest",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=autotest"
     }
   ],
   "softwareRequirements": {
@@ -294,7 +306,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "2272.753KB",
+  "fileSize": "2268.701KB",
   "citation": [
     {
       "@type": "ScholarlyArticle",
@@ -366,14 +378,12 @@
       "sameAs": "https://doi.org/10.5281/zenodo.14763686"
     }
   ],
-  "releaseNotes": "https://github.com/ropensci/gigs/blob/master/NEWS.md",
-  "readme": "https://github.com/ropensci/gigs/blob/main/README.md",
+  "releaseNotes": "https://github.com/ropensci/gigs/blob/main/NEWS.md",
   "contIntegration": ["https://github.com/ropensci/gigs/actions/workflows/R-CMD-check.yaml", "https://github.com/ropensci/gigs/actions?query=workflow%3Apkgcheck", "https://codecov.io/github/ropensci/gigs"],
   "developmentStatus": "https://www.repostatus.org/#active",
   "review": {
     "@type": "Review",
     "url": "https://github.com/ropensci/software-review/issues/626",
     "provider": "https://ropensci.org"
-  },
-  "keywords": ["growth-standards", "anthropometry", "intergrowth", "r", "who", "r-package", "rstats"]
+  }
 }

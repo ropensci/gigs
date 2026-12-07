@@ -27,7 +27,7 @@ arguments inputs.}
 \value{
 A numeric vector with estimated gestational ages in days. This
 vector will have a length equal to the outputs from
-\code{\link[vctrs:vec_recycle]{vctrs::vec_recycle_common()}}.
+\code{\link[vctrs:vec_recycle_common]{vctrs::vec_recycle_common()}}.
 }
 \description{
 Estimate gestational age using INTERGROWTH-21\if{html}{\out{<sup>}}st\if{html}{\out{</sup>}} predictive
@@ -35,7 +35,7 @@ equations
 }
 \note{
 Vector inputs to this function are recycled using
-\code{\link[vctrs:vec_recycle]{vctrs::vec_recycle_common()}}. The function will attempt to estimate the
+\code{\link[vctrs:vec_recycle_common]{vctrs::vec_recycle_common()}}. The function will attempt to estimate the
 gestational age (GA) in three steps, from highest to lowest accuracy.
 First, using crown-rump length measurements obtained in early pregnancy,
 then with both head circumference and femur length measurements, and

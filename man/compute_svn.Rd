@@ -61,7 +61,7 @@ Term-LGA \tab \code{"Term LGA"}    \tab \code{p} > 0.9       \tab
 appropriate-for-gestational age; LGA, large-for-gestational age.
 }
 \note{
-Input vectors are recycled by \code{\link[vctrs:vec_recycle]{vctrs::vec_recycle_common()}}, and must
+Input vectors are recycled by \code{\link[vctrs:vec_recycle_common]{vctrs::vec_recycle_common()}}, and must
 adhere to the
 \link[vctrs:theory-faq-recycling]{vctrs recycling rules}.
 }

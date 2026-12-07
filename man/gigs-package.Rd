@@ -14,14 +14,14 @@ age, stunting, wasting, and weight-for-age.
 \examples{
 \dontrun{
 help(package = "gigs")
-browseURL("https://www.github.com/ropensci/gigs")
+browseURL("https://github.com/ropensci/gigs")
 }
 }
 \seealso{
 Useful links:
 \itemize{
   \item \url{https://github.com/ropensci/gigs/}
-  \item \url{https://docs.ropensci.org/gigs}
+  \item \url{https://docs.ropensci.org/gigs/}
   \item Report bugs at \url{https://github.com/ropensci/gigs/issues}
 }
 
@@ -29,14 +29,19 @@ Useful links:
 \author{
 \strong{Maintainer}: Simon R Parker \email{simon.parker1471@outlook.com} (\href{https://orcid.org/0009-0003-8214-4496}{ORCID})
 
+Authors:
+\itemize{
+  \item Simon R Parker \email{simon.parker1471@outlook.com} (\href{https://orcid.org/0009-0003-8214-4496}{ORCID})
+}
+
 Other contributors:
 \itemize{
   \item Linda Vesel (\href{https://orcid.org/0000-0003-3753-4172}{ORCID}) [data contributor, contributor]
   \item Eric O Ohuma (\href{https://orcid.org/0000-0002-3116-2593}{ORCID}) [data contributor, contributor]
   \item Chitra Saraswati (\href{https://orcid.org/0000-0002-8159-0414}{ORCID}) [reviewer]
   \item Victor Ordu (\href{https://orcid.org/0000-0003-3716-0668}{ORCID}) [reviewer]
-  \item Bill & Melinda Gates Foundation [funder]
-  \item London School of Hygiene & Tropical Medicine [copyright holder]
+  \item Gates Foundation (ROR: 0456r8d26, \verb{https://ror.org/0456r8d26}) [funder]
+  \item London School of Hygiene & Tropical Medicine (ROR: 00a0jsq62, \verb{https://ror.org/00a0jsq62}) [copyright holder]
 }
 
 }

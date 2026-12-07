@@ -23,7 +23,7 @@ Estimate fetal weight in grams using the INTERGROWTH-21\if{html}{\out{<sup>}}st\
 predictive equation
 }
 \note{
-Inputs are recycled using \code{\link[vctrs:vec_recycle]{vctrs::vec_recycle_common()}}.
+Inputs are recycled using \code{\link[vctrs:vec_recycle_common]{vctrs::vec_recycle_common()}}.
 }
 \examples{
 # Estimate fetal weight in grams

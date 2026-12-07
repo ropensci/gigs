@@ -17,7 +17,7 @@ classify_stunting(
 }
 \arguments{
 \item{.data}{A \code{data.frame}-like tabular object with one or more rows. Must
-be permissible by \code{\link[checkmate:checkDataFrame]{checkmate::assert_data_frame()}}, so you can also supply
+be permissible by \code{\link[checkmate:assert_data_frame]{checkmate::assert_data_frame()}}, so you can also supply
 a \code{tibble}, \code{data.table}, or similar.}
 
 \item{lenht_cm}{<\code{\link[rlang:args_data_masking]{data-masking}}> The name of a
