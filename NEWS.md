@@ -2,6 +2,9 @@
 
 - Updated package in response to points raised by [@Frostbyrne](https://github.com/Frostbyrne):
     - When using `value2zscore(family = "who_gs", acronym = "lhfa", ...)`, interpolation was occurring across the 730/731-day split between the WHO length-for-age (up to 730 days) and height-for-age standards (731 days and over). Now when using this standards, ages in the interval `[730, 730.5)` are floored to 730, and ages in the interval `[730.5, 731)` are ceiling-ed to `731`, which matches the behaviour of the WHO `anthro` package.
+    - When using the WHO BMI-for-age standard, ages in `[730, 730.5)` now use
+      day-730 coefficients and ages in `[730.5, 731)` use day-731 coefficients,
+      avoiding interpolation across the length/height reference boundary.
     - `gigs_wlz()` and `classify_wasting()` - internal logic applied the WHO weight-for-length standard when `age_days < 731` and `age_days >= 731`. Now, the length/weight split is applied before/after 730.5 days: up to `age_days == 730.5` (two years exactly), the weight-for-length standard is used. For cases where `age_days >= 730.5`, the weight-for-height standard is used.
 - Documentation updates due to JOSS publication.
 - Other docs updates to fix minor errors with R CMD check.

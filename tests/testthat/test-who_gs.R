@@ -121,3 +121,23 @@ test_that(
       expected = c(730, 730, 730, 731, 731, 731, 731)
     )
 })
+
+test_that(
+  desc = "BMI-for-age: Use the correct reference at the two-year boundary",
+  {
+    ages <- c(730, 730.49, 730.5, 730.51, 731)
+    expected_ages <- c(730, 730, 731, 731, 731)
+    bmi <- 9.9 / 0.85^2
+
+    expect_equal(
+      value2zscore(bmi, ages, sex = "M", family = "who_gs", acronym = "bfa"),
+      value2zscore(bmi, expected_ages, sex = "M", family = "who_gs",
+                   acronym = "bfa")
+    )
+    expect_equal(
+      zscore2value(-2, ages, sex = "M", family = "who_gs", acronym = "bfa"),
+      zscore2value(-2, expected_ages, sex = "M", family = "who_gs",
+                   acronym = "bfa")
+    )
+  }
+)
